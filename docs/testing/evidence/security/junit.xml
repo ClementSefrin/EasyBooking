@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="14" failures="0" errors="0" time="6.621183">
+    <testsuite name="tests/security/access.test.ts" timestamp="2026-12-08T10:58:01.808Z" hostname="GALAXY-BOOK-CLEMENT" tests="4" failures="0" errors="0" skipped="0" time="0.8434875">
+        <testcase classname="tests/security/access.test.ts" name="Access control &gt; SC-04 every protected route returns 401 without a token, and the public ones stay public" time="0.3297707">
+        </testcase>
+        <testcase classname="tests/security/access.test.ts" name="Access control &gt; SC-05 a user cannot read, modify or cancel another user&apos;s data" time="0.0833533">
+        </testcase>
+        <testcase classname="tests/security/access.test.ts" name="Access control &gt; SC-06 extra fields in request bodies are ignored (mass assignment)" time="0.3871737">
+        </testcase>
+        <testcase classname="tests/security/access.test.ts" name="Access control &gt; SC-14 [FINDING F-01] a normal user cannot create, modify or delete rooms" time="0.041409">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/security/data-exposure.test.ts" timestamp="2026-12-08T10:58:01.826Z" hostname="GALAXY-BOOK-CLEMENT" tests="3" failures="0" errors="0" skipped="0" time="2.2469491">
+        <testcase classname="tests/security/data-exposure.test.ts" name="Data exposure and error handling &gt; SC-07 passwords and hashes never appear in responses, and are stored salted and hashed" time="2.1838031">
+        </testcase>
+        <testcase classname="tests/security/data-exposure.test.ts" name="Data exposure and error handling &gt; SC-11 server errors and unknown routes reveal no internal details" time="0.0267937">
+        </testcase>
+        <testcase classname="tests/security/data-exposure.test.ts" name="Data exposure and error handling &gt; SC-12 malformed or oversized request bodies get a clean 4xx, not a 500" time="0.0349529">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/security/http.test.ts" timestamp="2026-12-08T10:58:01.827Z" hostname="GALAXY-BOOK-CLEMENT" tests="2" failures="0" errors="0" skipped="0" time="0.0506619">
+        <testcase classname="tests/security/http.test.ts" name="HTTP hardening &gt; SC-09 security headers are set on every response (Helmet)" time="0.0349224">
+        </testcase>
+        <testcase classname="tests/security/http.test.ts" name="HTTP hardening &gt; SC-10 CORS only authorises the configured front-end origin" time="0.0146688">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/security/injection.test.ts" timestamp="2026-12-08T10:58:01.828Z" hostname="GALAXY-BOOK-CLEMENT" tests="2" failures="0" errors="0" skipped="0" time="2.3057362">
+        <testcase classname="tests/security/injection.test.ts" name="Injection &gt; SC-01 SQL injection payloads are rejected or stored as plain text, and the tables stay intact" time="0.8550421">
+        </testcase>
+        <testcase classname="tests/security/injection.test.ts" name="Injection &gt; SC-13 HTML and script payloads are stored as inert text, and the frontend never injects raw HTML" time="1.4489239">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/security/jwt.test.ts" timestamp="2026-12-08T10:58:01.828Z" hostname="GALAXY-BOOK-CLEMENT" tests="2" failures="0" errors="0" skipped="0" time="0.3437125">
+        <testcase classname="tests/security/jwt.test.ts" name="JWT handling &gt; SC-02 forged or tampered tokens are rejected" time="0.2910138">
+        </testcase>
+        <testcase classname="tests/security/jwt.test.ts" name="JWT handling &gt; SC-03 expired tokens and tokens of deleted users are refused" time="0.0509252">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/security/rateLimit.test.ts" timestamp="2026-12-08T10:58:01.829Z" hostname="GALAXY-BOOK-CLEMENT" tests="1" failures="0" errors="0" skipped="0" time="0.8306358">
+        <testcase classname="tests/security/rateLimit.test.ts" name="Login rate limiting &gt; SC-08 login is blocked after too many attempts, even with the right password" time="0.1663923">
+        </testcase>
+    </testsuite>
+</testsuites>

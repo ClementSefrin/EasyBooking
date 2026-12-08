@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="10" failures="0" errors="0" time="0.0602579">
+    <testsuite name="tests/unit/auth.test.ts" timestamp="2026-12-08T10:33:27.645Z" hostname="GALAXY-BOOK-CLEMENT" tests="3" failures="0" errors="0" skipped="0" time="0.0102251">
+        <testcase classname="tests/unit/auth.test.ts" name="Auth middleware &gt; UT-06 requireAuth accepts a valid token and sets req.auth" time="0.0055234">
+        </testcase>
+        <testcase classname="tests/unit/auth.test.ts" name="Auth middleware &gt; UT-07 requireAuth rejects missing, malformed, expired and forged tokens with 401" time="0.0031619">
+        </testcase>
+        <testcase classname="tests/unit/auth.test.ts" name="Auth middleware &gt; UT-08 requireSelf only lets a user act on their own id" time="0.0005337">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/unit/pgErrors.test.ts" timestamp="2026-12-08T10:33:27.649Z" hostname="GALAXY-BOOK-CLEMENT" tests="1" failures="0" errors="0" skipped="0" time="0.0049255">
+        <testcase classname="tests/unit/pgErrors.test.ts" name="handleConstraintError &gt; UT-09 maps Postgres constraint errors to HTTP responses" time="0.0039731">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/unit/schemas.test.ts" timestamp="2026-12-08T10:33:27.650Z" hostname="GALAXY-BOOK-CLEMENT" tests="5" failures="0" errors="0" skipped="0" time="0.0267309">
+        <testcase classname="tests/unit/schemas.test.ts" name="Date, booking and user schemas &gt; UT-01 dateSchema accepts real calendar dates" time="0.0030535">
+        </testcase>
+        <testcase classname="tests/unit/schemas.test.ts" name="Date, booking and user schemas &gt; UT-02 dateSchema rejects impossible dates and wrong formats" time="0.0006331">
+        </testcase>
+        <testcase classname="tests/unit/schemas.test.ts" name="Date, booking and user schemas &gt; UT-03 booking cannot start in the past, but can start today" time="0.0197298">
+        </testcase>
+        <testcase classname="tests/unit/schemas.test.ts" name="Date, booking and user schemas &gt; UT-04 booking end date cannot be before the start date" time="0.0008345">
+        </testcase>
+        <testcase classname="tests/unit/schemas.test.ts" name="Date, booking and user schemas &gt; UT-05 user schema enforces password length and cleans the email" time="0.0013267">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/unit/smoke.test.ts" timestamp="2026-12-08T10:33:27.655Z" hostname="GALAXY-BOOK-CLEMENT" tests="1" failures="0" errors="0" skipped="0" time="0.0183764">
+        <testcase classname="tests/unit/smoke.test.ts" name="SETUP: API unit environment &gt; SETUP-04 todayIso returns a YYYY-MM-DD date" time="0.0174664">
+        </testcase>
+    </testsuite>
+</testsuites>

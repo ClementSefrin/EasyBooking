@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="16" failures="0" errors="0" time="2.5502443">
+    <testsuite name="tests/integration/auth.test.ts" timestamp="2026-12-08T10:48:07.491Z" hostname="GALAXY-BOOK-CLEMENT" tests="4" failures="0" errors="0" skipped="0" time="1.2989211">
+        <testcase classname="tests/integration/auth.test.ts" name="Users and authentication &gt; IT-01 signup creates the user, never returns the password and stores a bcrypt hash" time="0.4676856">
+        </testcase>
+        <testcase classname="tests/integration/auth.test.ts" name="Users and authentication &gt; IT-02 signup rejects a duplicate email, whatever its case" time="0.4040981">
+        </testcase>
+        <testcase classname="tests/integration/auth.test.ts" name="Users and authentication &gt; IT-03 login returns a token for valid credentials and a generic 401 otherwise" time="0.3695859">
+        </testcase>
+        <testcase classname="tests/integration/auth.test.ts" name="Users and authentication &gt; IT-04 /auth/me returns the logged-in user and requires a valid token" time="0.0542069">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/integration/bookings.test.ts" timestamp="2026-12-08T10:48:07.495Z" hostname="GALAXY-BOOK-CLEMENT" tests="7" failures="0" errors="0" skipped="0" time="0.7853549">
+        <testcase classname="tests/integration/bookings.test.ts" name="Bookings &gt; IT-05 booking takes the user from the token and ignores a user sent in the body" time="0.1689279">
+        </testcase>
+        <testcase classname="tests/integration/bookings.test.ts" name="Bookings &gt; IT-06 overlapping bookings on the same room are refused, adjacent ones are accepted" time="0.2812478">
+        </testcase>
+        <testcase classname="tests/integration/bookings.test.ts" name="Bookings &gt; IT-07 booking an unknown room returns 400" time="0.0399727">
+        </testcase>
+        <testcase classname="tests/integration/bookings.test.ts" name="Bookings &gt; IT-08 listing returns only the caller&apos;s bookings, with room details" time="0.0867431">
+        </testcase>
+        <testcase classname="tests/integration/bookings.test.ts" name="Bookings &gt; IT-09 only upcoming bookings of the caller can be cancelled" time="0.064032">
+        </testcase>
+        <testcase classname="tests/integration/bookings.test.ts" name="Bookings &gt; IT-10 only upcoming bookings of the caller can be modified" time="0.0621392">
+        </testcase>
+        <testcase classname="tests/integration/bookings.test.ts" name="Bookings &gt; IT-13 invalid calendar dates return 400, not a server error (regression of UT-02)" time="0.0808554">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/integration/rooms.test.ts" timestamp="2026-12-08T10:48:07.503Z" hostname="GALAXY-BOOK-CLEMENT" tests="3" failures="0" errors="0" skipped="0" time="0.3279398">
+        <testcase classname="tests/integration/rooms.test.ts" name="Rooms &gt; IT-11 availability excludes rooms booked in the range, boundaries included" time="0.1810211">
+        </testcase>
+        <testcase classname="tests/integration/rooms.test.ts" name="Rooms &gt; IT-12 the public room calendar exposes booked dates only, never who booked" time="0.0421988">
+        </testcase>
+        <testcase classname="tests/integration/rooms.test.ts" name="Rooms &gt; IT-14 rooms: public reads, validated writes that require login" time="0.1031894">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/integration/setup.test.ts" timestamp="2026-12-08T10:48:07.503Z" hostname="GALAXY-BOOK-CLEMENT" tests="2" failures="0" errors="0" skipped="0" time="0.1380285">
+        <testcase classname="tests/integration/setup.test.ts" name="SETUP: integration environment &gt; SETUP-01 the app answers without starting a server" time="0.115209">
+        </testcase>
+        <testcase classname="tests/integration/setup.test.ts" name="SETUP: integration environment &gt; SETUP-02 the test database is reachable and reset between tests" time="0.0214648">
+        </testcase>
+    </testsuite>
+</testsuites>

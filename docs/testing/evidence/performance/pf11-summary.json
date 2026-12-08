@@ -1,0 +1,204 @@
+{
+    "metrics": {
+        "http_req_sending": {
+            "med": 0,
+            "max": 106.7377,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.05320772486772488,
+            "min": 0
+        },
+        "vus": {
+            "value": 15,
+            "min": 0,
+            "max": 20
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 11340,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_req_tls_handshaking": {
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0,
+            "min": 0
+        },
+        "http_reqs": {
+            "count": 11340,
+            "rate": 88.77044437934926
+        },
+        "http_req_receiving": {
+            "p(95)": 0.9994,
+            "avg": 0.19849783950617295,
+            "min": 0,
+            "med": 0,
+            "max": 38.0976,
+            "p(90)": 0.8092100000000001
+        },
+        "vus_max": {
+            "max": 20,
+            "value": 20,
+            "min": 20
+        },
+        "data_sent": {
+            "count": 2501215,
+            "rate": 19579.714906375135
+        },
+        "http_req_blocked": {
+            "med": 0,
+            "max": 112.9633,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.08167944444444444,
+            "min": 0
+        },
+        "http_req_duration": {
+            "min": 0.5037,
+            "med": 9.74305,
+            "max": 402.6475,
+            "p(90)": 21.193040000000003,
+            "p(95)": 27.129029999999993,
+            "avg": 12.498403227513167,
+            "thresholds": {
+                "p(95)<1000": false
+            }
+        },
+        "iterations": {
+            "count": 2264,
+            "rate": 17.722776549810117
+        },
+        "http_req_duration{expected_response:true}": {
+            "avg": 12.498403227513167,
+            "min": 0.5037,
+            "med": 9.74305,
+            "max": 402.6475,
+            "p(90)": 21.193040000000003,
+            "p(95)": 27.129029999999993
+        },
+        "data_received": {
+            "count": 210488646,
+            "rate": 1647722.2788560437
+        },
+        "http_req_connecting": {
+            "min": 0,
+            "med": 0,
+            "max": 108.8763,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.06392842151675486
+        },
+        "iteration_duration": {
+            "max": 1413.0362,
+            "p(90)": 1097.4619,
+            "p(95)": 1119.945765,
+            "avg": 1063.1265369699631,
+            "min": 1010.0363,
+            "med": 1056.2735
+        },
+        "checks": {
+            "passes": 11340,
+            "fails": 0,
+            "thresholds": {
+                "rate>0.99": false
+            },
+            "value": 1
+        },
+        "http_req_waiting": {
+            "p(95)": 26.835519999999967,
+            "avg": 12.2466976631393,
+            "min": 0,
+            "med": 9.538350000000001,
+            "max": 402.1795,
+            "p(90)": 20.966260000000002
+        }
+    },
+    "setup_data": {
+        "tokens": [
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk1OTksImV4cCI6MTc5NzM0NDM5OSwic3ViIjoiMSJ9.MZ3Xlms22T8b92jxtR6sGbrE9ST8x_mnCbWuamiwO1w",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDAsImV4cCI6MTc5NzM0NDQwMCwic3ViIjoiMiJ9.p0dYb0IbIf2iOSXDJ2WbAgJduYhqiT2VnQNWCM0aFbY",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDAsImV4cCI6MTc5NzM0NDQwMCwic3ViIjoiMyJ9.Y4V1aHqN9vTKEdzNna9WVHRSyt9Exufsy1hv6UDuJqo",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDAsImV4cCI6MTc5NzM0NDQwMCwic3ViIjoiNCJ9.wBdjiSXheXg_0CLtVWFxpPMRJXJcHM-DI4z8UEAw5pw",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDEsImV4cCI6MTc5NzM0NDQwMSwic3ViIjoiNSJ9.mh6dhuLd19dFND35Vr2Pj8keNiII4CUrYayZdJPs4E4",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDEsImV4cCI6MTc5NzM0NDQwMSwic3ViIjoiNiJ9.Rl1d8N98kkBx_WXajtiJGlFL_NdXes-tMstTWc1q6CY",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDEsImV4cCI6MTc5NzM0NDQwMSwic3ViIjoiNyJ9.wikyHY4a7durnuecYH2eIwqEtIPJC2vnFFjaxEggj9o",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDIsImV4cCI6MTc5NzM0NDQwMiwic3ViIjoiOCJ9.56FcP-bHaXZ0pFn2yYQUZTKg74k3yxTwiG78rI7cWjg",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDIsImV4cCI6MTc5NzM0NDQwMiwic3ViIjoiOSJ9.YpYHrV9DRILRuOMIHPCgIl_APYEu4fJZxKdWjlGfDgc",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDIsImV4cCI6MTc5NzM0NDQwMiwic3ViIjoiMTAifQ.GW3zubY3OELK7jgGjvQkJXhUChG0Ppgu3oCzpoUJxUY",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDMsImV4cCI6MTc5NzM0NDQwMywic3ViIjoiMTEifQ.WllnjCxqvfGXlfxrA-Taw1CyMrBbhp63dVOKS-6t4l4",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDMsImV4cCI6MTc5NzM0NDQwMywic3ViIjoiMTIifQ.6jTX8Hr6dyA9P3GjrYLwHUWiLo5SoHmvfFS9zSuPAqk",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDMsImV4cCI6MTc5NzM0NDQwMywic3ViIjoiMTMifQ.U7pZ_v2QmZ3f1O1bRLdqCWrV1Mx25NRGWBXuF14OONs",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDQsImV4cCI6MTc5NzM0NDQwNCwic3ViIjoiMTQifQ.n-4rN6tXmzqzVwdvu6ESrJa-TYMTNqeR3Nntq48u3Uo",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDQsImV4cCI6MTc5NzM0NDQwNCwic3ViIjoiMTUifQ.641faeXOcu8dYblvmbea3uOroyITPPBjUR81NDh5fL4",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDQsImV4cCI6MTc5NzM0NDQwNCwic3ViIjoiMTYifQ.5z2FTL2eRNr1hJr1UGOktR9oI2sIB6XBdORw19Dlrkg",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDUsImV4cCI6MTc5NzM0NDQwNSwic3ViIjoiMTcifQ.MoXs_AmuDu90noB7cNiY_-sJMIzfQE1E60TNHHse-R8",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDUsImV4cCI6MTc5NzM0NDQwNSwic3ViIjoiMTgifQ.T0Yiy-w8WqxdSiSl-IBOchbIg2tXcMy212Rq59z_r08",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDUsImV4cCI6MTc5NzM0NDQwNSwic3ViIjoiMTkifQ.PYht5_MKEEY6b9727Br4EMr-QCOxpwnsStIu3y7nL_0",
+            "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3Mzk2MDYsImV4cCI6MTc5NzM0NDQwNiwic3ViIjoiMjAifQ.k5v5zQ5PhZCbKcLTceVzJVQH3wPQrz8GSfGgz-YtJu8"
+        ]
+    },
+    "root_group": {
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "setup": {
+                "name": "setup",
+                "path": "::setup",
+                "id": "5c0f8025f7e0b6654089e5b00e950f1a",
+                "groups": {},
+                "checks": {
+                    "login: status is 200": {
+                        "passes": 20,
+                        "fails": 0,
+                        "name": "login: status is 200",
+                        "path": "::setup::login: status is 200",
+                        "id": "d9548e39afa746ca3fb79143b0179a79"
+                    }
+                }
+            }
+        },
+        "checks": {
+            "journey: rooms listed": {
+                "name": "journey: rooms listed",
+                "path": "::journey: rooms listed",
+                "id": "f7cf326bffac6e3102d0551432002bbe",
+                "passes": 2264,
+                "fails": 0
+            },
+            "journey: calendar loaded": {
+                "path": "::journey: calendar loaded",
+                "id": "2b9db8e14440f99062c33a1e9497eaa2",
+                "passes": 2264,
+                "fails": 0,
+                "name": "journey: calendar loaded"
+            },
+            "journey: booking created (201)": {
+                "name": "journey: booking created (201)",
+                "path": "::journey: booking created (201)",
+                "id": "1f3a9223a1b7eb499681a4180fc8ca41",
+                "passes": 2264,
+                "fails": 0
+            },
+            "journey: own bookings listed": {
+                "fails": 0,
+                "name": "journey: own bookings listed",
+                "path": "::journey: own bookings listed",
+                "id": "3fdb3cac8e332a6797c0dd5877b2b72f",
+                "passes": 2264
+            },
+            "journey: booking cancelled (204)": {
+                "name": "journey: booking cancelled (204)",
+                "path": "::journey: booking cancelled (204)",
+                "id": "1d6cef34810873fec8d05faebac2cf93",
+                "passes": 2264,
+                "fails": 0
+            }
+        },
+        "name": "",
+        "path": ""
+    }
+}

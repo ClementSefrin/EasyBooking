@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.*
+!.env.example
+!.env.test.example
+!.env.perf.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Coverage / caches
+coverage/
+.cache/
+.vite/
+.eslintcache
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json

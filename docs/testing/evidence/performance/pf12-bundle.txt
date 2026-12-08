@@ -1,0 +1,12 @@
+
+> @mono/web@0.1.0 perf:bundle
+> node scripts/bundle-size.mjs
+
+┌─────────┬──────────────────────┬───────────┬──────────────┐
+│ (index) │ file                 │ size (KB) │ gzipped (KB) │
+├─────────┼──────────────────────┼───────────┼──────────────┤
+│ 0       │ 'index-CJjWG6cy.js'  │ '501.9'   │ '165.1'      │
+│ 1       │ 'index-CxNcK3ga.css' │ '60.1'    │ '10.9'       │
+└─────────┴──────────────────────┴───────────┴──────────────┘
+Total JavaScript, gzipped: 165.1 KB (limit 300 KB)
+PASS

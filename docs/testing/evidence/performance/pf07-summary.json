@@ -1,0 +1,154 @@
+{
+    "metrics": {
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 18268,
+            "thresholds": {
+                "rate<0.05": false
+            },
+            "value": 0
+        },
+        "http_req_connecting": {
+            "avg": 0.01799202977884827,
+            "min": 0,
+            "med": 0,
+            "max": 34.6983,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "data_sent": {
+            "count": 1711681,
+            "rate": 17027.90787194942
+        },
+        "iteration_duration": {
+            "avg": 1902.46317164441,
+            "min": 505.3434,
+            "med": 2578.2296,
+            "max": 3713.0085,
+            "p(90)": 3197.098,
+            "p(95)": 3273.65051
+        },
+        "http_req_waiting": {
+            "p(95)": 1006.2038,
+            "avg": 349.8740949036585,
+            "min": 0,
+            "med": 307.3343,
+            "max": 1759.292,
+            "p(90)": 857.5430699999998
+        },
+        "data_received": {
+            "count": 294584104,
+            "rate": 2930540.78619367
+        },
+        "vus_max": {
+            "value": 200,
+            "min": 200,
+            "max": 200
+        },
+        "http_req_tls_handshaking": {
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0,
+            "min": 0
+        },
+        "http_req_duration": {
+            "p(90)": 857.8222799999999,
+            "p(95)": 1006.392825,
+            "avg": 350.0146702156798,
+            "min": 0,
+            "med": 307.35445,
+            "max": 1759.292,
+            "thresholds": {
+                "p(95)<3000": false
+            }
+        },
+        "http_req_blocked": {
+            "avg": 0.02282563499014672,
+            "min": 0,
+            "med": 0,
+            "max": 34.6983,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "checks": {
+            "passes": 18268,
+            "fails": 0,
+            "value": 1
+        },
+        "iterations": {
+            "rate": 45.43279691203735,
+            "count": 4567
+        },
+        "http_reqs": {
+            "count": 18268,
+            "rate": 181.7311876481494
+        },
+        "http_req_duration{expected_response:true}": {
+            "med": 307.35445,
+            "max": 1759.292,
+            "p(90)": 857.8222799999999,
+            "p(95)": 1006.392825,
+            "avg": 350.0146702156798,
+            "min": 0
+        },
+        "http_req_sending": {
+            "avg": 0.009773959929932121,
+            "min": 0,
+            "med": 0,
+            "max": 8.5185,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "vus": {
+            "value": 10,
+            "min": 1,
+            "max": 200
+        },
+        "http_req_receiving": {
+            "min": 0,
+            "med": 0,
+            "max": 47.7658,
+            "p(90)": 0.5992,
+            "p(95)": 0.9073649999999998,
+            "avg": 0.1308013520910885
+        }
+    },
+    "root_group": {
+        "checks": {
+            "rooms: status is 200": {
+                "fails": 0,
+                "name": "rooms: status is 200",
+                "path": "::rooms: status is 200",
+                "id": "c867b8fbe27bf94069cbb8d2acc2adbc",
+                "passes": 4567
+            },
+            "room: status is 200": {
+                "passes": 4567,
+                "fails": 0,
+                "name": "room: status is 200",
+                "path": "::room: status is 200",
+                "id": "86ea0513a084e629f6181f0e2a6777eb"
+            },
+            "calendar: status is 200": {
+                "name": "calendar: status is 200",
+                "path": "::calendar: status is 200",
+                "id": "892de32ca10a63a3df9d5db44570f2b0",
+                "passes": 4567,
+                "fails": 0
+            },
+            "availability: status is 200": {
+                "id": "2264a06c431cfa81e5ca90227e3b8913",
+                "passes": 4567,
+                "fails": 0,
+                "name": "availability: status is 200",
+                "path": "::availability: status is 200"
+            }
+        },
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {}
+    }
+}

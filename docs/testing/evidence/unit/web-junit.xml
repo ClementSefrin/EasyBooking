@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="6" failures="0" errors="0" time="0.024419">
+    <testsuite name="src/components/CapacityRange.test.ts" timestamp="2026-12-08T10:33:37.113Z" hostname="GALAXY-BOOK-CLEMENT" tests="1" failures="0" errors="0" skipped="0" time="0.0029266">
+        <testcase classname="src/components/CapacityRange.test.ts" name="Capacity filter &gt; UT-11 filters by min and max (null = no limit) and labels each case" time="0.0020372">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/lib/bookings.test.ts" timestamp="2026-12-08T10:33:37.116Z" hostname="GALAXY-BOOK-CLEMENT" tests="1" failures="0" errors="0" skipped="0" time="0.0035612">
+        <testcase classname="src/lib/bookings.test.ts" name="Booking history &gt; UT-12 classifies bookings as upcoming, ongoing or past, and sorts the history" time="0.0026129">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/lib/dates.test.ts" timestamp="2026-12-08T10:33:37.122Z" hostname="GALAXY-BOOK-CLEMENT" tests="2" failures="0" errors="0" skipped="0" time="0.0035471">
+        <testcase classname="src/lib/dates.test.ts" name="Date helpers &gt; UT-10 toIso and fromIso round-trip without timezone shift, and dayCount is inclusive" time="0.0020577">
+        </testcase>
+        <testcase classname="src/lib/dates.test.ts" name="Date helpers &gt; UT-13 dates are formatted in French" time="0.0005198">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/lib/rooms.test.ts" timestamp="2026-12-08T10:33:37.127Z" hostname="GALAXY-BOOK-CLEMENT" tests="1" failures="0" errors="0" skipped="0" time="0.0117005">
+        <testcase classname="src/lib/rooms.test.ts" name="Room sorting &gt; UT-14 sorts rooms by capacity and by name using French collation" time="0.0106703">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/test/smoke.test.ts" timestamp="2026-12-08T10:33:37.128Z" hostname="GALAXY-BOOK-CLEMENT" tests="1" failures="0" errors="0" skipped="0" time="0.0026836">
+        <testcase classname="src/test/smoke.test.ts" name="SETUP: web test environment &gt; SETUP-03 runs in jsdom with the @ alias and jest-dom matchers" time="0.0017066">
+        </testcase>
+    </testsuite>
+</testsuites>
